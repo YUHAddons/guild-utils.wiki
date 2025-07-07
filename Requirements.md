@@ -16,9 +16,9 @@ The YUH Roster Helper is a tool intended to allow for the management of raid coo
 
 ---
 
-## 3. Business Objectives
+## 3. Project Objectives
 
-- What business problem does this application solve?
+- What problem does this application solve?
 - What are the key goals and success criteria?
 - How will success be measured?
 
@@ -74,7 +74,10 @@ The YUH Roster Helper is a tool intended to allow for the management of raid coo
 
 ### 7.1 User Personas
 
-- Brief descriptions of main user types, their roles, and needs.
+- GM / Raid Leader
+- Healing Officer
+- Other Healer
+- Regular Raider
 
 ### 7.2 User Stories
 
